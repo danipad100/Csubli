@@ -1,4 +1,4 @@
-const VERSION = 'v40_46';
+const VERSION = 'v40_50';
 const CACHE_NAME = 'suite-csubli-' + VERSION;
 
 const URLS_TO_CACHE = [
